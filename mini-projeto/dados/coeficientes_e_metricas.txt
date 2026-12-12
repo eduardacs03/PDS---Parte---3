@@ -1,0 +1,38 @@
+========================================================================
+DADOS E PARÂMETROS DO MINI PROJETO - FILTRAGEM DIGITAL (FIR vs IIR)
+========================================================================
+
+1. PARÂMETROS DO SINAL SINTÉTICO
+- Frequência de amostragem (fs): 1000 Hz
+- Duração: 2.0 s (2000 amostras)
+- Semente aleatória (seed): 42 (np.random.default_rng(42))
+- Componente útil: senoide de 5 Hz, amplitude 1.0
+- Interferência: senoide de 100 Hz, amplitude 0.5
+- Ruído branco gaussiano: desvio padrão 0.1
+
+2. FILTRO FIR (JANELA DE HAMMING)
+- Tipo: Passa-baixas
+- Frequência de corte (fc): 20 Hz
+- Ordem (N): 50 (51 coeficientes)
+- Denominador (a_fir): [1.0]
+- Atraso de grupo: 25.00 amostras (0.025 s)
+
+3. FILTRO IIR (BUTTERWORTH)
+- Tipo: Passa-baixas
+- Frequência de corte (fc): 20 Hz
+- Ordem (N): 4
+- Coeficientes do numerador (b_iir):
+  [2.73517488e-05, 1.09406995e-04, 1.64110493e-04, 1.09406995e-04, 2.73517488e-05]
+- Coeficientes do denominador (a_iir):
+  [ 1.00000000e+00, -3.67172909e+00,  5.06799839e+00, -3.11596693e+00,  7.19910327e-01]
+- Zeros no Plano-Z: 4 zeros em z = -1.0 + 0.0j
+- Polos no Plano-Z:
+  p1,2 = 0.9032 +/- 0.1144j  (|p| = 0.9104)
+  p3,4 = 0.9327 +/- 0.0493j  (|p| = 0.9340)
+
+4. RESUMO DAS MÉTRICAS DE DESEMPENHO (TABELA 10.8)
+- MSE (Filtro FIR): 0.0321 | MSE (Filtro IIR): 0.0448
+- SNR de entrada: 3.70 dB
+- SNR de saída (FIR): 11.92 dB | SNR de saída (IIR): 10.48 dB
+- Ganho em 5 Hz (FIR): -0.02 dB | Ganho em 5 Hz (IIR): -0.0001 dB
+- Atenuação em 100 Hz (FIR): -53.81 dB | Atenuação em 100 Hz (IIR): -55.92 dB
