@@ -1,0 +1,9 @@
+Metrica,Sinal_Original,Filtro_FIR_Ordem_50,Filtro_IIR_Butterworth_Ordem_4,Unidade
+Erro_Medio_Quadratico_MSE,-,0.0321,0.0448,adimensional
+Relacao_Sinal_Ruido_SNR,3.70,11.92,10.48,dB
+Ganho_em_5Hz_Sinal_Util,0.00,-0.02,-0.0001,dB
+Atenuacao_em_100Hz_Interferencia,0.00,-53.81,-55.92,dB
+Atraso_de_Grupo_em_5Hz,0.00,25.00,13.68,amostras
+Atraso_de_Grupo_em_5Hz_Tempo,0.00,25.00,13.68,ms
+Linearidade_de_Fase,-,Linear (exata),Nao_Linear,-
+Estabilidade,-,Incondicionalmente_Estavel,Estavel (polos no interior do circulo unitario),-
